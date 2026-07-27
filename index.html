@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17251f" />
+    <meta
+      name="description"
+      content="Acompanhamento do plano de treino de força e corrida de 12 semanas do Gabriel."
+    />
+    <title>Treino do Gabriel · 12 semanas</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <a class="brand" href="#hoje" data-view-link="today" aria-label="Ir para Hoje">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>
+          <strong>Ritmo &amp; Força</strong>
+          <small>Gabriel · ciclo de 12 semanas</small>
+        </span>
+      </a>
+
+      <div class="week-control">
+        <label for="week-select">Semana atual</label>
+        <select id="week-select" aria-label="Selecionar semana atual"></select>
+      </div>
+    </header>
+
+    <main id="conteudo" tabindex="-1">
+      <div id="app">
+        <div class="loading-state" role="status">
+          <span class="loading-dot" aria-hidden="true"></span>
+          Preparando seu treino…
+        </div>
+      </div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <button class="nav-item is-active" type="button" data-view="today" aria-current="page">
+        <span class="nav-icon" aria-hidden="true">●</span>
+        Hoje
+      </button>
+      <button class="nav-item" type="button" data-view="week">
+        <span class="nav-icon" aria-hidden="true">▦</span>
+        Semana
+      </button>
+      <button class="nav-item" type="button" data-view="plan">
+        <span class="nav-icon" aria-hidden="true">≡</span>
+        Plano
+      </button>
+    </nav>
+
+    <div class="timer-dock" id="timer-dock" hidden aria-live="polite">
+      <div>
+        <small>Descanso</small>
+        <strong id="timer-value">00:00</strong>
+      </div>
+      <button id="timer-cancel" class="button button-quiet button-small" type="button">Encerrar</button>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

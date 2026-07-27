@@ -1,0 +1,818 @@
+{
+  "meta": {
+    "atleta": "Gabriel",
+    "objetivos": [
+      "resistencia",
+      "definicao",
+      "emagrecimento"
+    ],
+    "duracao_semanas": 12,
+    "criado_em": "2026-07-27",
+    "versao": "3.0",
+    "atualizado_em": "2026-07-27",
+    "grupos_priorizados": [
+      "peitoral",
+      "core"
+    ],
+    "restricoes": [
+      "core_sem_equipamento"
+    ]
+  },
+  "divisao_semanal": [
+    {
+      "dia": "segunda",
+      "tipo": "forca",
+      "ref": "treino_a"
+    },
+    {
+      "dia": "terca",
+      "tipo": "corrida",
+      "ref": "corrida_1"
+    },
+    {
+      "dia": "quarta",
+      "tipo": "forca",
+      "ref": "treino_b"
+    },
+    {
+      "dia": "quinta",
+      "tipo": "corrida",
+      "ref": "corrida_2"
+    },
+    {
+      "dia": "sexta",
+      "tipo": "forca",
+      "ref": "treino_c"
+    },
+    {
+      "dia": "sabado",
+      "tipo": "descanso",
+      "ref": "descanso_ativo"
+    },
+    {
+      "dia": "domingo",
+      "tipo": "corrida",
+      "ref": "corrida_3"
+    }
+  ],
+  "treinos": [
+    {
+      "id": "treino_a",
+      "nome": "Treino A",
+      "foco": "Peito + Quadríceps + Core",
+      "duracao_min": 68,
+      "total_series": 27,
+      "aquecimento": "5 min bike/esteira leve + 2 séries leves de supino reto (~40 kg)",
+      "core_do_dia": "Flexão de tronco + anti-extensão",
+      "exercicios": [
+        {
+          "id": "a1",
+          "nome": "Supino reto com barra",
+          "grupo": "peitoral",
+          "series": 4,
+          "reps": "8-10",
+          "descanso_seg": 120,
+          "carga_sugerida": "55-60 kg",
+          "tipo": "composto",
+          "prioritario": true
+        },
+        {
+          "id": "a2",
+          "nome": "Agachamento livre (ou hack machine)",
+          "grupo": "quadriceps",
+          "series": 3,
+          "reps": "6-8",
+          "descanso_seg": 150,
+          "carga_sugerida": "50-60 kg",
+          "tipo": "composto"
+        },
+        {
+          "id": "a3",
+          "nome": "Crucifixo na máquina (peck deck)",
+          "grupo": "peitoral",
+          "series": 2,
+          "reps": "12-15",
+          "descanso_seg": 60,
+          "carga_sugerida": "moderada",
+          "tipo": "isolado",
+          "prioritario": true
+        },
+        {
+          "id": "a4",
+          "nome": "Remada curvada com barra",
+          "grupo": "costas",
+          "series": 3,
+          "reps": "8-10",
+          "descanso_seg": 120,
+          "carga_sugerida": "40-45 kg",
+          "tipo": "composto"
+        },
+        {
+          "id": "a5",
+          "nome": "Cadeira flexora",
+          "grupo": "posterior_coxa",
+          "series": 3,
+          "reps": "10-12",
+          "descanso_seg": 90,
+          "carga_sugerida": "moderada",
+          "tipo": "isolado"
+        },
+        {
+          "id": "a6",
+          "nome": "Desenvolvimento com halteres (sentado)",
+          "grupo": "ombros",
+          "series": 3,
+          "reps": "8-10",
+          "descanso_seg": 90,
+          "carga_sugerida": "14-16 kg cada",
+          "tipo": "composto"
+        },
+        {
+          "id": "a7",
+          "nome": "Elevação lateral",
+          "grupo": "ombros",
+          "series": 2,
+          "reps": "12-15",
+          "descanso_seg": 60,
+          "carga_sugerida": "8-10 kg cada",
+          "tipo": "isolado"
+        },
+        {
+          "id": "a8",
+          "nome": "Rosca direta com barra W",
+          "grupo": "biceps",
+          "series": 2,
+          "reps": "10-12",
+          "descanso_seg": 60,
+          "carga_sugerida": "20-25 kg",
+          "tipo": "isolado"
+        },
+        {
+          "id": "a9",
+          "nome": "Abdominal (crunch) no solo — 2 s de pausa no topo",
+          "grupo": "core",
+          "series": 3,
+          "reps": "15-20",
+          "descanso_seg": 60,
+          "carga_sugerida": "peso corporal",
+          "tipo": "isolado",
+          "prioritario": true,
+          "progressao": [
+            "braços cruzados no peito",
+            "mãos atrás da cabeça",
+            "braços estendidos acima da cabeça"
+          ],
+          "equipamento": "nenhum"
+        },
+        {
+          "id": "a10",
+          "nome": "Prancha isométrica",
+          "grupo": "core",
+          "series": 2,
+          "reps": "40 s",
+          "descanso_seg": 45,
+          "carga_sugerida": "peso corporal",
+          "tipo": "isometrico",
+          "prioritario": true,
+          "progressao": [
+            "tempo indicado",
+            "+5-10 s por semana",
+            "elevar um pé do solo"
+          ],
+          "equipamento": "nenhum"
+        }
+      ]
+    },
+    {
+      "id": "treino_b",
+      "nome": "Treino B",
+      "foco": "Peito Inclinado + Posterior + Core",
+      "duracao_min": 68,
+      "total_series": 28,
+      "aquecimento": "5 min esteira + mobilidade de quadril e ombro + 1 série leve de supino inclinado",
+      "core_do_dia": "Porção infra-umbilical + oblíquos / estabilização lateral",
+      "exercicios": [
+        {
+          "id": "b1",
+          "nome": "Supino inclinado com halteres",
+          "grupo": "peitoral",
+          "series": 4,
+          "reps": "8-10",
+          "descanso_seg": 105,
+          "carga_sugerida": "20-22 kg cada",
+          "tipo": "composto",
+          "prioritario": true
+        },
+        {
+          "id": "b2",
+          "nome": "Levantamento terra romeno (RDL)",
+          "grupo": "posterior_coxa",
+          "series": 3,
+          "reps": "8-10",
+          "descanso_seg": 150,
+          "carga_sugerida": "50-60 kg",
+          "tipo": "composto"
+        },
+        {
+          "id": "b3",
+          "nome": "Crossover na polia alta",
+          "grupo": "peitoral",
+          "series": 2,
+          "reps": "12-15",
+          "descanso_seg": 60,
+          "carga_sugerida": "13-15 kg por lado",
+          "tipo": "isolado",
+          "prioritario": true
+        },
+        {
+          "id": "b4",
+          "nome": "Barra fixa assistida ou puxada alta",
+          "grupo": "costas",
+          "series": 3,
+          "reps": "8-10",
+          "descanso_seg": 120,
+          "carga_sugerida": "pegada pronada aberta",
+          "tipo": "composto"
+        },
+        {
+          "id": "b5",
+          "nome": "Leg press 45°",
+          "grupo": "quadriceps",
+          "series": 3,
+          "reps": "10-12",
+          "descanso_seg": 120,
+          "carga_sugerida": "100-120 kg",
+          "tipo": "composto"
+        },
+        {
+          "id": "b6",
+          "nome": "Remada baixa na polia (triângulo)",
+          "grupo": "costas",
+          "series": 3,
+          "reps": "10-12",
+          "descanso_seg": 90,
+          "carga_sugerida": "moderada",
+          "tipo": "composto"
+        },
+        {
+          "id": "b7",
+          "nome": "Crucifixo invertido (peck deck inverso)",
+          "grupo": "ombros",
+          "series": 2,
+          "reps": "12-15",
+          "descanso_seg": 60,
+          "carga_sugerida": "leve",
+          "tipo": "isolado"
+        },
+        {
+          "id": "b8",
+          "nome": "Tríceps na polia com corda",
+          "grupo": "triceps",
+          "series": 3,
+          "reps": "10-12",
+          "descanso_seg": 60,
+          "carga_sugerida": "moderada",
+          "tipo": "isolado"
+        },
+        {
+          "id": "b9",
+          "nome": "Elevação de pernas deitado no solo (reverse crunch)",
+          "grupo": "core",
+          "series": 3,
+          "reps": "12-15",
+          "descanso_seg": 45,
+          "carga_sugerida": "peso corporal",
+          "tipo": "isolado",
+          "prioritario": true,
+          "progressao": [
+            "joelhos flexionados 90°",
+            "joelhos semiflexionados",
+            "pernas estendidas, descida em 3 s sem tocar o solo"
+          ],
+          "equipamento": "nenhum"
+        },
+        {
+          "id": "b10",
+          "nome": "Prancha lateral",
+          "grupo": "core",
+          "series": 2,
+          "reps": "30 s cada lado",
+          "descanso_seg": 30,
+          "carga_sugerida": "peso corporal",
+          "tipo": "isometrico",
+          "prioritario": true,
+          "progressao": [
+            "tempo indicado",
+            "+5-10 s por semana",
+            "elevar o pé de cima"
+          ],
+          "equipamento": "nenhum"
+        }
+      ]
+    },
+    {
+      "id": "treino_c",
+      "nome": "Treino C",
+      "foco": "Peito Máquina + Unilateral + Core",
+      "duracao_min": 73,
+      "total_series": 29,
+      "aquecimento": "5 min bike + 2 séries leves de agachamento livre",
+      "core_do_dia": "Anti-extensão dinâmica + isometria global",
+      "exercicios": [
+        {
+          "id": "c1",
+          "nome": "Supino na máquina (ou declinado com barra)",
+          "grupo": "peitoral",
+          "series": 3,
+          "reps": "10-12",
+          "descanso_seg": 90,
+          "carga_sugerida": "50-55 kg",
+          "tipo": "composto",
+          "prioritario": true
+        },
+        {
+          "id": "c2",
+          "nome": "Agachamento búlgaro com halteres",
+          "grupo": "quadriceps",
+          "series": 3,
+          "reps": "10-12 cada perna",
+          "descanso_seg": 90,
+          "carga_sugerida": "12-16 kg cada",
+          "tipo": "composto"
+        },
+        {
+          "id": "c3",
+          "nome": "Crossover de baixo para cima (low to high)",
+          "grupo": "peitoral",
+          "series": 2,
+          "reps": "12-15",
+          "descanso_seg": 60,
+          "carga_sugerida": "10-13 kg por lado",
+          "tipo": "isolado",
+          "prioritario": true
+        },
+        {
+          "id": "c4",
+          "nome": "Puxada alta pegada neutra",
+          "grupo": "costas",
+          "series": 3,
+          "reps": "8-10",
+          "descanso_seg": 120,
+          "carga_sugerida": "moderada",
+          "tipo": "composto"
+        },
+        {
+          "id": "c5",
+          "nome": "Stiff com halteres",
+          "grupo": "posterior_coxa",
+          "series": 3,
+          "reps": "10-12",
+          "descanso_seg": 90,
+          "carga_sugerida": "18-22 kg cada",
+          "tipo": "composto"
+        },
+        {
+          "id": "c6",
+          "nome": "Cadeira extensora",
+          "grupo": "quadriceps",
+          "series": 2,
+          "reps": "12-15",
+          "descanso_seg": 60,
+          "carga_sugerida": "moderada",
+          "tipo": "isolado"
+        },
+        {
+          "id": "c7",
+          "nome": "Desenvolvimento Arnold ou máquina",
+          "grupo": "ombros",
+          "series": 3,
+          "reps": "10-12",
+          "descanso_seg": 75,
+          "carga_sugerida": "12-14 kg cada",
+          "tipo": "composto"
+        },
+        {
+          "id": "c8",
+          "nome": "Rosca martelo + Tríceps francês (bi-set)",
+          "grupo": "bracos",
+          "series": 2,
+          "reps": "12 cada",
+          "descanso_seg": 45,
+          "carga_sugerida": "12-14 kg / 15-18 kg",
+          "tipo": "biset",
+          "biset": true
+        },
+        {
+          "id": "c9",
+          "nome": "Dead bug (contralateral, controlado)",
+          "grupo": "core",
+          "series": 3,
+          "reps": "10-12 cada lado",
+          "descanso_seg": 45,
+          "carga_sugerida": "peso corporal",
+          "tipo": "isolado",
+          "prioritario": true,
+          "progressao": [
+            "só braço ou só perna",
+            "contralateral (braço + perna oposta)",
+            "contralateral com 3 s de pausa na extensão"
+          ],
+          "equipamento": "nenhum"
+        },
+        {
+          "id": "c10",
+          "nome": "Hollow hold",
+          "grupo": "core",
+          "series": 2,
+          "reps": "20-30 s",
+          "descanso_seg": 45,
+          "carga_sugerida": "peso corporal",
+          "tipo": "isolado",
+          "prioritario": true,
+          "progressao": [
+            "joelhos flexionados",
+            "pernas estendidas",
+            "braços estendidos acima da cabeça"
+          ],
+          "equipamento": "nenhum"
+        },
+        {
+          "id": "c11",
+          "nome": "Panturrilha em pé",
+          "grupo": "panturrilha",
+          "series": 3,
+          "reps": "12-15",
+          "descanso_seg": 45,
+          "carga_sugerida": "moderada",
+          "tipo": "isolado"
+        }
+      ]
+    }
+  ],
+  "plano_corrida": {
+    "objetivo": "Completar 5 km em 12 semanas",
+    "regra_ritmo": "Ritmo fácil = conseguir falar frases completas enquanto corre",
+    "aquecimento_padrao": "5 min de caminhada antes e depois",
+    "fases": [
+      {
+        "nome": "Fase 1 — Base (corrida/caminhada)",
+        "semanas": [
+          {
+            "semana": 1,
+            "sessoes": [
+              {
+                "id": "r1-1",
+                "slot": "corrida_1",
+                "descricao": "8 × (1 min corrida / 90 s caminhada)",
+                "duracao_min": 25,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r1-2",
+                "slot": "corrida_2",
+                "descricao": "8 × (1 min corrida / 90 s caminhada)",
+                "duracao_min": 25,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r1-3",
+                "slot": "corrida_3",
+                "descricao": "8 × (1 min corrida / 90 s caminhada)",
+                "duracao_min": 25,
+                "intensidade": "facil"
+              }
+            ]
+          },
+          {
+            "semana": 2,
+            "sessoes": [
+              {
+                "id": "r2-1",
+                "slot": "corrida_1",
+                "descricao": "8 × (90 s corrida / 90 s caminhada)",
+                "duracao_min": 28,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r2-2",
+                "slot": "corrida_2",
+                "descricao": "8 × (90 s corrida / 90 s caminhada)",
+                "duracao_min": 28,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r2-3",
+                "slot": "corrida_3",
+                "descricao": "9 × (90 s corrida / 90 s caminhada)",
+                "duracao_min": 30,
+                "intensidade": "facil"
+              }
+            ]
+          },
+          {
+            "semana": 3,
+            "sessoes": [
+              {
+                "id": "r3-1",
+                "slot": "corrida_1",
+                "descricao": "6 × (3 min corrida / 90 s caminhada)",
+                "duracao_min": 30,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r3-2",
+                "slot": "corrida_2",
+                "descricao": "6 × (3 min corrida / 90 s caminhada)",
+                "duracao_min": 30,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r3-3",
+                "slot": "corrida_3",
+                "descricao": "7 × (3 min corrida / 90 s caminhada)",
+                "duracao_min": 33,
+                "intensidade": "facil"
+              }
+            ]
+          },
+          {
+            "semana": 4,
+            "sessoes": [
+              {
+                "id": "r4-1",
+                "slot": "corrida_1",
+                "descricao": "5 × (4 min corrida / 90 s caminhada)",
+                "duracao_min": 30,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r4-2",
+                "slot": "corrida_2",
+                "descricao": "5 × (4 min corrida / 90 s caminhada)",
+                "duracao_min": 30,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r4-3",
+                "slot": "corrida_3",
+                "descricao": "5 × (5 min corrida / 2 min caminhada)",
+                "duracao_min": 35,
+                "intensidade": "facil"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Fase 2 — Corrida contínua",
+        "semanas": [
+          {
+            "semana": 5,
+            "sessoes": [
+              {
+                "id": "r5-1",
+                "slot": "corrida_1",
+                "descricao": "4 × (5 min / 90 s caminhada)",
+                "duracao_min": 28,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r5-2",
+                "slot": "corrida_2",
+                "descricao": "3 × (8 min / 2 min caminhada)",
+                "duracao_min": 30,
+                "intensidade": "moderada"
+              },
+              {
+                "id": "r5-3",
+                "slot": "corrida_3",
+                "descricao": "20 min contínuos",
+                "duracao_min": 20,
+                "intensidade": "facil"
+              }
+            ]
+          },
+          {
+            "semana": 6,
+            "sessoes": [
+              {
+                "id": "r6-1",
+                "slot": "corrida_1",
+                "descricao": "3 × (8 min / 2 min caminhada)",
+                "duracao_min": 30,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r6-2",
+                "slot": "corrida_2",
+                "descricao": "2 × (12 min / 2 min caminhada)",
+                "duracao_min": 26,
+                "intensidade": "moderada"
+              },
+              {
+                "id": "r6-3",
+                "slot": "corrida_3",
+                "descricao": "25 min contínuos",
+                "duracao_min": 25,
+                "intensidade": "facil"
+              }
+            ]
+          },
+          {
+            "semana": 7,
+            "sessoes": [
+              {
+                "id": "r7-1",
+                "slot": "corrida_1",
+                "descricao": "20 min contínuos",
+                "duracao_min": 20,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r7-2",
+                "slot": "corrida_2",
+                "descricao": "2 × 8 min em ritmo moderado (3 min pausa)",
+                "duracao_min": 25,
+                "intensidade": "moderada"
+              },
+              {
+                "id": "r7-3",
+                "slot": "corrida_3",
+                "descricao": "28 min contínuos",
+                "duracao_min": 28,
+                "intensidade": "facil"
+              }
+            ]
+          },
+          {
+            "semana": 8,
+            "sessoes": [
+              {
+                "id": "r8-1",
+                "slot": "corrida_1",
+                "descricao": "25 min contínuos",
+                "duracao_min": 25,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r8-2",
+                "slot": "corrida_2",
+                "descricao": "3 × 6 min moderado (2 min pausa)",
+                "duracao_min": 25,
+                "intensidade": "moderada"
+              },
+              {
+                "id": "r8-3",
+                "slot": "corrida_3",
+                "descricao": "32 min contínuos (~4,5 km)",
+                "duracao_min": 32,
+                "intensidade": "facil"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Fase 3 — Específico 5 km",
+        "semanas": [
+          {
+            "semana": 9,
+            "sessoes": [
+              {
+                "id": "r9-1",
+                "slot": "corrida_1",
+                "descricao": "25 min fácil",
+                "duracao_min": 25,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r9-2",
+                "slot": "corrida_2",
+                "descricao": "6 × 400 m forte (90 s trote entre)",
+                "duracao_min": 30,
+                "intensidade": "forte"
+              },
+              {
+                "id": "r9-3",
+                "slot": "corrida_3",
+                "descricao": "35 min fácil",
+                "duracao_min": 35,
+                "intensidade": "facil"
+              }
+            ]
+          },
+          {
+            "semana": 10,
+            "sessoes": [
+              {
+                "id": "r10-1",
+                "slot": "corrida_1",
+                "descricao": "30 min fácil",
+                "duracao_min": 30,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r10-2",
+                "slot": "corrida_2",
+                "descricao": "5 × 600 m forte (2 min trote)",
+                "duracao_min": 32,
+                "intensidade": "forte"
+              },
+              {
+                "id": "r10-3",
+                "slot": "corrida_3",
+                "descricao": "5 km fácil — primeira distância completa",
+                "duracao_min": 35,
+                "intensidade": "facil",
+                "marco": true
+              }
+            ]
+          },
+          {
+            "semana": 11,
+            "sessoes": [
+              {
+                "id": "r11-1",
+                "slot": "corrida_1",
+                "descricao": "25 min fácil",
+                "duracao_min": 25,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r11-2",
+                "slot": "corrida_2",
+                "descricao": "20 min em ritmo alvo de prova",
+                "duracao_min": 30,
+                "intensidade": "moderada"
+              },
+              {
+                "id": "r11-3",
+                "slot": "corrida_3",
+                "descricao": "40 min fácil",
+                "duracao_min": 40,
+                "intensidade": "facil"
+              }
+            ]
+          },
+          {
+            "semana": 12,
+            "sessoes": [
+              {
+                "id": "r12-1",
+                "slot": "corrida_1",
+                "descricao": "20 min fácil (taper)",
+                "duracao_min": 20,
+                "intensidade": "facil"
+              },
+              {
+                "id": "r12-2",
+                "slot": "corrida_2",
+                "descricao": "4 × 400 m no ritmo alvo",
+                "duracao_min": 25,
+                "intensidade": "moderada"
+              },
+              {
+                "id": "r12-3",
+                "slot": "corrida_3",
+                "descricao": "TESTE: 5 km cronometrado",
+                "duracao_min": 33,
+                "intensidade": "maxima",
+                "marco": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "progressao": {
+    "metodo": "dupla_progressao",
+    "regra": "Trabalhe com 1-3 reps na reserva (RIR 1-3). Ao atingir o topo da faixa de reps em todas as séries com boa técnica, aumente a carga.",
+    "incremento_composto_kg": [
+      2.5,
+      5
+    ],
+    "incremento_isolado_kg": [
+      1,
+      2
+    ],
+    "deload_semanas": [
+      6,
+      12
+    ],
+    "deload_regra": "Reduzir para 2 séries por exercício mantendo a carga",
+    "nota_core": "Core sem carga externa: a progressão vem de alavanca, cadência e tempo sob tensão. Ao atingir o topo da faixa com folga, avance para o próximo nível listado em 'progressao' do exercício em vez de somar repetições.",
+    "nota_ombro": "Volume alto de empurrar. Em caso de dor na frente do ombro, trocar supino reto com barra por halteres e reduzir amplitude no crossover."
+  },
+  "volume_semanal_por_grupo": {
+    "peitoral": 17,
+    "core": 15,
+    "costas": 12,
+    "quadriceps": 11,
+    "posterior_coxa": 9,
+    "ombros": 10,
+    "biceps": 4,
+    "triceps": 5,
+    "panturrilha": 3
+  }
+}
