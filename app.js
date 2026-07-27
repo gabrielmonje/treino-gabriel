@@ -1,4 +1,5 @@
 const STORAGE_KEY = "treino-gabriel-v1";
+const THEME_KEY = "treino-gabriel-theme";
 const DAYS = [
   { key: "segunda", short: "Seg", label: "Segunda" },
   { key: "terca", short: "Ter", label: "Terça" },
@@ -14,6 +15,9 @@ const weekSelect = document.querySelector("#week-select");
 const toast = document.querySelector("#toast");
 const timerDock = document.querySelector("#timer-dock");
 const timerValue = document.querySelector("#timer-value");
+const themeToggle = document.querySelector("#theme-toggle");
+const themeIcon = document.querySelector("#theme-icon");
+const themeMeta = document.querySelector('meta[name="theme-color"]');
 
 let plan;
 let activeView = "today";
@@ -100,6 +104,9 @@ function populateWeekSelect() {
 }
 
 function bindGlobalEvents() {
+  updateThemeToggle();
+  themeToggle.addEventListener("click", toggleTheme);
+
   weekSelect.addEventListener("change", () => {
     state.currentWeek = Number(weekSelect.value);
     activeSession = null;
@@ -128,6 +135,34 @@ function bindGlobalEvents() {
   app.addEventListener("click", handleAppClick);
   app.addEventListener("input", handleAppInput);
   document.querySelector("#timer-cancel").addEventListener("click", stopTimer);
+}
+
+function toggleTheme() {
+  const currentTheme = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+  applyTheme(currentTheme === "dark" ? "light" : "dark", true);
+}
+
+function applyTheme(theme, persist = false) {
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.style.colorScheme = theme;
+  if (themeMeta) themeMeta.content = theme === "dark" ? "#0c1511" : "#17251f";
+  if (persist) {
+    try {
+      localStorage.setItem(THEME_KEY, theme);
+    } catch (error) {
+      console.warn("A preferência de tema não pôde ser salva.", error);
+    }
+  }
+  updateThemeToggle();
+}
+
+function updateThemeToggle() {
+  const isDark = document.documentElement.dataset.theme === "dark";
+  if (themeMeta) themeMeta.content = isDark ? "#0c1511" : "#17251f";
+  themeToggle.setAttribute("aria-label", isDark ? "Ativar modo claro" : "Ativar modo escuro");
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.title = isDark ? "Ativar modo claro" : "Ativar modo escuro";
+  themeIcon.textContent = isDark ? "☀" : "☾";
 }
 
 function setNavState() {

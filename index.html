@@ -9,6 +9,21 @@
       content="Acompanhamento do plano de treino de força e corrida de 12 semanas do Gabriel."
     />
     <title>Treino do Gabriel · 12 semanas</title>
+    <script>
+      (() => {
+        const key = "treino-gabriel-theme";
+        try {
+          const saved = localStorage.getItem(key);
+          const theme = saved === "dark" || saved === "light"
+            ? saved
+            : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch {
+          document.documentElement.dataset.theme = "light";
+        }
+      })();
+    </script>
     <link rel="stylesheet" href="./styles.css" />
     <script src="./app.js" defer></script>
   </head>
@@ -24,9 +39,14 @@
         </span>
       </a>
 
-      <div class="week-control">
-        <label for="week-select">Semana atual</label>
-        <select id="week-select" aria-label="Selecionar semana atual"></select>
+      <div class="header-actions">
+        <div class="week-control">
+          <label for="week-select">Semana atual</label>
+          <select id="week-select" aria-label="Selecionar semana atual"></select>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
       </div>
     </header>
 
